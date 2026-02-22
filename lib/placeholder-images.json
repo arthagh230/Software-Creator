@@ -1,0 +1,22 @@
+{
+  "placeholderImages": [
+    {
+      "id": "profile-main",
+      "description": "Arpan Ghosh Main Portrait",
+      "imageUrl": "https://i.postimg.cc/MppPqvmg/IMG-20260206-WA0027.jpg",
+      "imageHint": "professional man portrait"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Arpan Ghosh Asset 1",
+      "imageUrl": "https://i.postimg.cc/yNWbXkJ8/Whats-App-Image-2026-02-22-at-4-35-51-AM.jpg",
+      "imageHint": "coding workspace"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Arpan Ghosh Asset 2",
+      "imageUrl": "https://i.postimg.cc/W1kWYQNS/Whats-App-Image-2026-02-22-at-4-14-41-AM.jpg",
+      "imageHint": "technology abstract"
+    }
+  ]
+}
